@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Neuroscience Community Map - Split View</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#258df4",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #dbe0e6;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased overflow-hidden">
+<div class="flex h-screen flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex h-16 items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark px-8 z-20">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">neurology</span>
+</div>
+<h1 class="text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100">German Neuroscience <span class="text-primary">Community</span></h1>
+</div>
+<div class="flex items-center gap-8">
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Directory</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Events</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Publications</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">About</a>
+</nav>
+<div class="h-6 w-px bg-slate-200 dark:bg-slate-700 mx-2"></div>
+<button class="flex items-center justify-center rounded-lg h-10 px-6 bg-primary text-white text-sm font-bold transition-all hover:bg-primary/90">
+                    Login
+                </button>
+</div>
+</header>
+<main class="flex flex-1 overflow-hidden">
+<!-- Left Side: Registration Form -->
+<div class="w-full lg:w-[450px] xl:w-[500px] flex flex-col bg-white dark:bg-background-dark border-r border-slate-200 dark:border-slate-800 p-8 xl:p-12 overflow-y-auto custom-scrollbar">
+<div class="mb-10">
+<h2 class="text-3xl font-extrabold tracking-tight mb-3">Join the Map</h2>
+<p class="text-slate-500 dark:text-slate-400 leading-relaxed">
+                        Register to visualize neuroscience research across Germany and connect with your peers.
+                    </p>
+</div>
+<form class="flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Full Name</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-xl">person</span>
+<input class="w-full pl-12 pr-4 py-3.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" placeholder="Enter your full name" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">City</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-xl">location_on</span>
+<input class="w-full pl-12 pr-4 py-3.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" placeholder="e.g. Berlin" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Institution</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-xl">account_balance</span>
+<input class="w-full pl-12 pr-4 py-3.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" placeholder="University or Research Center" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Professional Role</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-xl">school</span>
+<select class="w-full pl-12 pr-4 py-3.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none appearance-none transition-all">
+<option disabled="" selected="" value="">Select your role</option>
+<option value="researcher">Researcher</option>
+<option value="student">Student</option>
+<option value="professor">Professor</option>
+<option value="other">Other</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="mt-4">
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 transition-all flex items-center justify-center gap-2" type="submit">
+                            Add to Map
+                            <span class="material-symbols-outlined text-xl">map</span>
+</button>
+</div>
+</form>
+<div class="mt-auto pt-10 text-center">
+<p class="text-xs text-slate-400 uppercase tracking-widest font-semibold">Supported by major research institutes</p>
+<div class="flex justify-center gap-6 mt-4 opacity-50 grayscale">
+<div class="w-8 h-8 rounded-full bg-slate-200"></div>
+<div class="w-8 h-8 rounded-full bg-slate-200"></div>
+<div class="w-8 h-8 rounded-full bg-slate-200"></div>
+</div>
+</div>
+</div>
+<!-- Right Side: Interactive Map -->
+<div class="hidden lg:block flex-1 relative bg-slate-100 dark:bg-slate-900 overflow-hidden">
+<!-- Map Controls Overlay -->
+<div class="absolute top-6 left-6 z-10 flex gap-3">
+<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 rounded-full shadow-md text-sm font-bold text-primary border border-primary/10">
+<span class="material-symbols-outlined text-lg">person</span>
+                        Researcher
+                    </button>
+<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 rounded-full shadow-md text-sm font-bold text-slate-600 dark:text-slate-300 hover:text-primary transition-colors border border-transparent">
+<span class="material-symbols-outlined text-lg">school</span>
+                        University
+                    </button>
+<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 rounded-full shadow-md text-sm font-bold text-slate-600 dark:text-slate-300 hover:text-primary transition-colors border border-transparent">
+<span class="material-symbols-outlined text-lg">corporate_fare</span>
+                        Institution
+                    </button>
+</div>
+<div class="absolute top-6 right-6 z-10 flex flex-col gap-2">
+<button class="w-10 h-10 bg-white dark:bg-slate-800 rounded-lg shadow-md flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-50 transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+<button class="w-10 h-10 bg-white dark:bg-slate-800 rounded-lg shadow-md flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-50 transition-colors">
+<span class="material-symbols-outlined">remove</span>
+</button>
+</div>
+<!-- Map Background -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Minimalist grayscale map of Germany" data-location="Germany" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB3gGjwwXaL1eHlHYFzVuqL-EdfS3LIJASVEgoC5hAGnflTSl9H2DRD8aJ3elM2FMp-eFBbvGylJt2ldd5Fes8ZoffLPAUAvVRSVrgguqSFldWS6-yhQf4PnPHx1ndfGqqpogTamcCv5XlKi4tuOuJpTiFzKHMBLcBPIn7KA-StI0RYPEJBfHOJ68xZCgmX9SXpXU79ADMkbKkiV1MF9WLPJIh06PgT7L6rDYPoZPxS-sKeBxt9dL7hwGp_FYYN8G-XCXZlMDsxXwA');">
+<!-- Overlay for coloring and minimalism -->
+<div class="absolute inset-0 bg-primary/5 backdrop-blur-[1px] mix-blend-multiply"></div>
+<!-- Decorative Pins -->
+<div class="absolute top-[20%] left-[45%] group cursor-pointer">
+<div class="bg-primary w-4 h-4 rounded-full ring-4 ring-primary/30 flex items-center justify-center">
+<div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+</div>
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 whitespace-nowrap bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg shadow-xl opacity-0 group-hover:opacity-100 transition-opacity border border-slate-100 dark:border-slate-700">
+<span class="text-xs font-bold">Humboldt University, Berlin</span>
+</div>
+</div>
+<div class="absolute top-[45%] left-[30%] group cursor-pointer">
+<div class="bg-primary w-4 h-4 rounded-full ring-4 ring-primary/30 flex items-center justify-center">
+<div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+</div>
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 whitespace-nowrap bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg shadow-xl opacity-0 group-hover:opacity-100 transition-opacity border border-slate-100 dark:border-slate-700">
+<span class="text-xs font-bold">Goethe University, Frankfurt</span>
+</div>
+</div>
+<div class="absolute top-[70%] left-[55%] group cursor-pointer">
+<div class="bg-primary w-4 h-4 rounded-full ring-4 ring-primary/30 flex items-center justify-center">
+<div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+</div>
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 whitespace-nowrap bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg shadow-xl opacity-0 group-hover:opacity-100 transition-opacity border border-slate-100 dark:border-slate-700">
+<span class="text-xs font-bold">LMU Munich</span>
+</div>
+</div>
+<div class="absolute top-[30%] left-[65%] group cursor-pointer">
+<div class="bg-primary/60 w-3 h-3 rounded-full flex items-center justify-center"></div>
+</div>
+<div class="absolute top-[50%] left-[45%] group cursor-pointer">
+<div class="bg-primary/60 w-3 h-3 rounded-full flex items-center justify-center"></div>
+</div>
+<div class="absolute top-[35%] left-[25%] group cursor-pointer">
+<div class="bg-primary/60 w-3 h-3 rounded-full flex items-center justify-center"></div>
+</div>
+</div>
+<!-- Stats Overlay -->
+<div class="absolute bottom-6 left-6 right-6 flex justify-between items-end">
+<div class="bg-white/80 dark:bg-slate-800/80 backdrop-blur-md p-4 rounded-xl border border-white/20 shadow-xl flex gap-8">
+<div>
+<p class="text-xs font-bold text-slate-500 uppercase tracking-tighter">Registered Members</p>
+<p class="text-2xl font-black text-primary">1,248</p>
+</div>
+<div class="w-px bg-slate-300 dark:bg-slate-600 my-1"></div>
+<div>
+<p class="text-xs font-bold text-slate-500 uppercase tracking-tighter">Institutions</p>
+<p class="text-2xl font-black text-slate-900 dark:text-white">84</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<div class="flex -space-x-3">
+<img alt="Researcher" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-800 object-cover" data-alt="Female researcher headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8dRnqov_hq6crA3sWbOQEfqyYgVT95joVWizYsxouZ-7f8HuZk25QM9daeKdiQvvlGjPMHNe5GHEoZ6GMr3aGRQABputc4q2zW7t_HnUFXz1ufGrcZKMbxB5yR7qQRolc1kq3mmdfb3DUNASf8Ih-p9FAvDOpfS3VSn9wtllySM5VZM1v9WDO10MV0yt4pIcxi_enoFBfUpddPd2hose6GrOIjmQgqWdbbByyY4ncxW2PbRQeRHsBLheWJfIW4hTzeHYEHx_-jFY"/>
+<img alt="Researcher" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-800 object-cover" data-alt="Male researcher headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCblL4x_GyY5s_SbKPTYkh7T-d4RU4_XoGlJ5AcLfU6Gvy-i80FXJlGsMz4_beKP7puEXaQhnkjorsElj4RSFinFDcQVmicb6AoseZvmHg6PMBRkJznRJzokz-8b6ZeHt5YnCkg-wkpRCCVJZS9qbhIe4b5PHe22172n9nfU5dHb_P1wdmncO5NWjNWjyJEhoHqNB279KIF-pxy7t9VjQ3GkzLemeiflzjRr-vuOSfEfFGzICmYBQsW4bZ4tG3li_wM0_0OlhUg-tA"/>
+<img alt="Researcher" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-800 object-cover" data-alt="Scientist in lab coat headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnHQYfoT975-SbFk9ltyYPx18sCxIot4XDMlE6M06i9cFq61lalZVunvfHamjH3L4b2WP0vm5GVvrIydX0J6yTZ0tldJgTN2NzOVmdZzG9fBKaXe6g6kyH5IqtPB6dQPyVrmdU5oPRuco3v1O2amDJdtZP3R1OzmcNhB2pU7DmRWlAZqBkD7NBzS8WD1XGF_IdXmFidroJl4QOo77yQYhKRclowJGZs6vS7ssFcLtrgnlV6IZcYhAn2424rvTQArUOpLMHcMNwF5Y"/>
+<div class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-800 bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-[10px] font-bold">+241</div>
+</div>
+<p class="text-xs font-bold text-slate-600 dark:text-slate-400 bg-white/60 dark:bg-slate-900/60 backdrop-blur px-2 py-1 rounded">Recently joined from Hamburg</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
